@@ -80,6 +80,111 @@
   color: #fb6107 !important;
 }
 
+
+/* color per section selected by maria pia */
+
+.col-hist{
+  color: #784212 ;
+}
+
+.col-optio{
+  color: #7d6608 ;
+}
+
+.col-stand{ 
+  color: #154360 ;
+  
+}
+
+.col-sim{
+  color: #626567 ;
+}
+
+.col-vot{
+  color: #943126 ;
+  
+}
+
+.col-ex{
+  color: #196f3d  ;
+}
+
+
+/* colored content box per section and color selected by maria pia */
+
+
+.content-box-stand{
+    border-radius: 15px;
+    margin: 0 0 10px;
+    overflow: hidden;
+    padding: 10px;
+    width: 100%;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #154360;
+}
+
+.content-box-ex{
+    border-radius: 15px;
+    margin: 0 0 10px;
+    overflow: hidden;
+    padding: 10px;
+    width: 100%;
+    border-width: 3px;
+    border-style: solid;
+    border-color:  #196f3d ;
+}
+
+.content-box-vot{
+    border-radius: 15px;
+    margin: 0 0 10px;
+    overflow: hidden;
+    padding: 10px;
+    width: 100%;
+    border-width: 3px;
+    border-style: solid;
+    border-color:   #943126  ;
+}
+
+.content-box-sim{
+    border-radius: 15px;
+    margin: 0 0 10px;
+    overflow: hidden;
+    padding: 10px;
+    width: 100%;
+    border-width: 3px;
+    border-style: solid;
+    border-color:   #626567  ;
+}
+
+
+
+/*trial for box with header */
+
+figure{
+    width:400px;
+    height:220px;
+    border-radius:4px;
+    border:2px solid #ccc;
+    position:relative;
+    padding:48px 10px 10px
+}
+
+figure:before {
+    content: attr(data-title);
+    position: absolute;
+    top: 0px;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    text-indent: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+
+
+
 /* Grey text */
 .grey-mid {
   color: #7f7f7f !important;
@@ -269,3 +374,6 @@ hr, .title-slide h2::after, .mline h1::after {
   color: #e5e5e5;
   height: 1px;
 }
+
+
+
