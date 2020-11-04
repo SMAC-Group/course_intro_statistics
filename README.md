@@ -1,5 +1,5 @@
 
-Welcome to the course on **Introduction to Statistics**
+Welcome to the course **Introduction to Statistics**
 (taught by [Maria-Pia Victoria-Feser](https://www.unige.ch/gsem/en/research/faculty/all/maria-pia-victoria-feser/) and [Stéphane Guerrier](https://stephaneguerrier.com/)) given at the University of Geneva.
 
 # Course material
