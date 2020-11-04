@@ -1,7 +1,6 @@
 
-Welcome to the course on **Introduction to Statistical Literacy**
-(taught by [Stéphane Guerrier](https://stephaneguerrier.com/)) given
-within the course *Comprendre le numérique* at the University of Geneva.
+Welcome to the course on **Introduction to Statistics**
+(taught by [Maria-Pia Victoria-Feser](https://www.unige.ch/gsem/en/research/faculty/all/maria-pia-victoria-feser/) and [Stéphane Guerrier](https://stephaneguerrier.com/)) given at the University of Geneva.
 
 # Course material
 
@@ -10,8 +9,8 @@ if you are connected to the internet. If you’re going off grid, grab the
 PDFs. You’ll miss out on gifs and videos, but the rest will actually
 show up. These slides were prepared with the help of Prof. [Maria-Pia
 Victoria-Feser](https://www.unige.ch/gsem/en/research/faculty/all/maria-pia-victoria-feser/),
-Prof. [Roberto Molinari](https://github.com/robertomolinari) and [Yuming
-Zhang](https://github.com/Yuming-Zhang).
+Prof. [Roberto Molinari](https://github.com/robertomolinari), [Yuming
+Zhang](https://github.com/Yuming-Zhang) and [Lionel Voirol](hhtps:://github.com/lionelvoirol).
 
 *Note:* The slides were created with
 [`xaringan`](https://github.com/yihui/xaringan/wiki) in
@@ -19,12 +18,3 @@ Zhang](https://github.com/Yuming-Zhang).
 [template](https://github.com/edrubin/EC607S20) is based on the work of
 Dr. [Ed Rubin](https://edrub.in)
 
-**[Lecture: Introduction to Statistical Literacy
-🤓](https://raw.githack.com/stephaneguerrier/StatLiteracy/main/slides.html)**
-
-**Note formats:**
-[.html](https://raw.githack.com/stephaneguerrier/StatLiteracy/main/slides.html)
-|
-[.pdf](https://raw.githack.com/stephaneguerrier/StatLiteracy/main/slides.pdf)
-|
-[.Rmd](https://raw.githack.com/stephaneguerrier/StatLiteracy/main/slides.Rmd)
