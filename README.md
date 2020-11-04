@@ -10,7 +10,7 @@ PDFs. You’ll miss out on gifs and videos, but the rest will actually
 show up. These slides were prepared with the help of Prof. [Maria-Pia
 Victoria-Feser](https://www.unige.ch/gsem/en/research/faculty/all/maria-pia-victoria-feser/),
 Prof. [Roberto Molinari](https://github.com/robertomolinari), [Yuming
-Zhang](https://github.com/Yuming-Zhang) and [Lionel Voirol](hhtps:://github.com/lionelvoirol).
+Zhang](https://github.com/Yuming-Zhang) and [Lionel Voirol](https://github.com/lionelvoirol).
 
 *Note:* The slides were created with
 [`xaringan`](https://github.com/yihui/xaringan/wiki) in
