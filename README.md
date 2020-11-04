@@ -16,5 +16,5 @@ Zhang](https://github.com/Yuming-Zhang) and [Lionel Voirol](https://github.com/l
 [`xaringan`](https://github.com/yihui/xaringan/wiki) in
 [`R`](https://www.r-project.org/) and the
 [template](https://github.com/edrubin/EC607S20) is based on the work of
-Dr. [Ed Rubin](https://edrub.in)
+Dr. [Ed Rubin](https://edrub.in).
 
