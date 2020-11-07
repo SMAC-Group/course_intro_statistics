@@ -70,8 +70,8 @@ make_plot = function(delay_sleep = 0){
       text(x = 20 + delta2, y = 19 ,labels = paste("Sample size: ", n_sample), cex = 2)
       text(x = 20 + delta2, y = 17 ,labels = paste("Iteration:", iter_i), cex = 2)
       
-      text(x = 20 + delta2-delta_txt, y = 15 ,labels = bquote("Nbr of women in sample: " ~ .(sum(sample_vec))), cex = 1.5)
-      text(x = 20 + delta2-delta_txt, y = 13 ,labels = bquote(hat(p) ~ "=" ~ .(mean(sample_vec)))  ,cex = 1.5)
+      text(x = 20 + delta2, y = 15-delta_txt ,labels = bquote("Nbr of women in sample: " ~ .(sum(sample_vec))), cex = 1.5)
+      text(x = 20 + delta2, y = 13-delta_txt ,labels = bquote(hat(p) ~ "=" ~ .(mean(sample_vec)))  ,cex = 1.5)
       
       
       # store p_hat

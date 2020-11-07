@@ -316,12 +316,10 @@ How many sets (combinations) of different students are possible?
 ---
 
 # .col-sim[Simulation Study]
+.col-sim[Simulation Study 1]
 
-TO DO
+.center[![](gif_intro_stats/animation.gif)]
 
-.content-box-stand[.red[Show a (dynamic) sequence of  drawings without replacement for the number of female students (the drawing number and associated proportion). Chose say $n=300,200,100$ Put also the code somewhere.]
-
-]
 
 ---
 
