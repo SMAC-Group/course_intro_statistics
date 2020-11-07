@@ -214,7 +214,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 ---
 
-# .col-sim[Simulation Study]
+# .col-sim[💻 Simulation Study]
 
 .content-box-ex[
 
@@ -227,7 +227,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 ]
 
 ---
-# .col-sim[Simulation Study]
+# .col-sim[💻 Simulation Study]
 
 .content-box-vot[
 
@@ -244,7 +244,7 @@ Suppose that during a class (last year), where not all student attended, the pro
 
 ---
 
-# .col-sim[Simulation Study]
+# .col-sim[💻 Simulation Study]
 
 .content-box-sim[
 
@@ -263,7 +263,7 @@ We will first suppose that, for the last ingredient, the fact of attending the c
 
 ---
 
-# .col-sim[Simulation Study]
+# .col-sim[💻 Simulation Study]
 
 .content-box-sim[
 
@@ -281,7 +281,7 @@ One can also do this simulation study for different values (i.e. many) of the nu
 
 ---
 
-# .col-sim[Simulation Study]
+# .col-sim[💻 Simulation Study]
 
 .content-box-vot[
 
@@ -299,7 +299,7 @@ How many sets (combinations) of different students are possible?
 
 ---
 
-# .col-sim[Simulation Study]
+# .col-sim[💻 Simulation Study]
 .col-sim[Simulation Study 1]
 
 .center[![](gif_intro_stats/animation.gif)]
@@ -307,6 +307,48 @@ How many sets (combinations) of different students are possible?
 
 ---
 
+# .col-sim[💻 Simulation Study]
+
+
+```r
+# Simulation
+sample_size = c(50,100,200,300)
+pop = c(rep(1,226), rep(0,151))
+iter = 100
+phat_mat = matrix(NA, ncol = iter, nrow = length(sample_size))
+counter = 12345
+for(sample_size_i in sample_size){
+  for(iter_i in seq(iter)){
+    # draw sample
+    set.seed(counter)
+    sample_i = sample(pop, size = sample_size_i)
+    # compute phat
+    phat_i = mean(sample_i)
+    counter = counter+1
+    # save phat
+    phat_mat[which(sample_size == sample_size_i), iter_i] = phat_i
+  }
+}
+```
+
+---
+
+# .col-sim[💻 Simulation Study results]
+
+
+```r
+par(mar = c(5.1, 5.5, 4.1, 2.1))
+boxplot(phat_mat, use.cols = F, 
+        names=c("50", "100", "200", "300"),
+        ylab = expression(hat(p)),
+        xlab = "Sample size", 
+        main= bquote("Distribution of " ~ hat(p)))
+abline(h = mean(pop), col = "blue4")
+```
+
+![](course_intro_statistics_slides_files/figure-html/unnamed-chunk-3-1.png)&lt;!-- --&gt;
+
+---
 # 💡️ Take home message
 
 .content-box-stand[
@@ -379,7 +421,7 @@ Today, statistical methods are applied in all fields that involve decision makin
 
 ---
 
-# 💻  Homework
+# 📝  Homework
 
 .content-box-stand[
 

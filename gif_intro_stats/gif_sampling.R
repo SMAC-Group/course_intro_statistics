@@ -79,7 +79,7 @@ make_plot = function(delay_sleep = 0){
       p_hat_vec[iter_i] = p_hat
       boxplot(p_hat_vec, add = F, main = bquote("Distribution of "~ hat(p)), ylim = c(0.3, 0.9))
       beeswarm::beeswarm(p_hat_vec, add = T, pch = 16)
-      abline(h = 226 / 377, col = "red")
+      abline(h = 226 / 377, col = "blue4")
       
       Sys.sleep(delay_sleep)
 
@@ -96,8 +96,33 @@ make_plot = function(delay_sleep = 0){
 #make_plot(delay_sleep = .1)
 
 library(gifski)
-gif_file <- save_gif(make_plot(), width = 900, height = 550, res = 92, delay = .5)
+gif_file <- save_gif(make_plot(), width = 900, height = 550, delay = .8, res = 92)
 utils::browseURL(gif_file)
 
 
+# code sample
+
+# sample_size = c(50,100,200,300)
+# pop = c(rep(1,226), rep(0,151))
+# iter = 100
+# phat_mat = matrix(NA, ncol = iter, nrow = length(sample_size))
+# counter = 12345
+# for(sample_size_i in sample_size){
+#   for(iter_i in seq(iter)){
+#     # draw sample
+#     set.seed(counter)
+#     sample_i = sample(pop, size = sample_size_i)
+#     # compute phat
+#     phat_i = mean(sample_i)
+#     counter = counter+1
+#     # save phat
+#     phat_mat[which(sample_size == sample_size_i), iter_i] = phat_i
+#   }
+# }
+# 
+# 
+# boxplot(phat_mat, use.cols = F, names=c("50", "100", "200", "300"),
+#         ylab = expression(hat(p)),xlab = "Sample size", 
+#         main= bquote("Distribution of " ~ hat(p)))
+# abline(h = mean(pop), col = "blue4")
 
