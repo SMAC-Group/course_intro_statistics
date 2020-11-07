@@ -77,10 +77,10 @@ make_plot = function(delay_sleep = 0){
       # store p_hat
       p_hat = mean(sample_vec)
       p_hat_vec[iter_i] = p_hat
-      boxplot(p_hat_vec, add = F, main = bquote("Distribution of "~ hat(p)), ylim = c(0.3, 0.9))
+      boxplot(p_hat_vec, add = F, main = bquote("Distribution of "~ hat(p)), ylim = c(0.4, 0.8))
       beeswarm::beeswarm(p_hat_vec, add = T, pch = 16)
+      points(p_hat_vec[iter_i], cex=1.3, col = "darkorange", pch = 16)
       abline(h = 226 / 377, col = "blue4")
-      
       Sys.sleep(delay_sleep)
 
   
