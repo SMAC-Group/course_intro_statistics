@@ -4,11 +4,9 @@
     <title>Introduction to Statistics Introduction to Data Analytics</title>
     <meta charset="utf-8" />
     <meta name="author" content="Maria-Pia Victoria Feser" />
-    <link href="course_intro_statistics_slides_files/remark-css-0.0.1/default.css" rel="stylesheet" />
-    <link href="course_intro_statistics_slides_files/remark-css-0.0.1/metropolis.css" rel="stylesheet" />
-    <link href="course_intro_statistics_slides_files/remark-css-0.0.1/metropolis-fonts.css" rel="stylesheet" />
     <link href="course_intro_statistics_slides_files/remark-css-0.0.1/hygge.css" rel="stylesheet" />
     <link rel="stylesheet" href="my-css.css" type="text/css" />
+    <link rel="stylesheet" href="xaringan-themer.css" type="text/css" />
   </head>
   <body>
     <textarea id="source">
@@ -16,9 +14,11 @@ class: center, middle, inverse, title-slide
 
 # Introduction to Statistics<br/>Introduction to Data Analytics
 ### Maria-Pia Victoria Feser
-### 07 November, 2020
+### 09 November, 2020
 
 ---
+
+
 
 
 
@@ -27,13 +27,22 @@ class: center, middle, inverse, title-slide
 
 # Table of Content
 
+[General Information](#general_info)
 
+[Definitions](#def1)
+
+[Leading Example](#ex1)
+
+[Simulation study](#sim1)
+
+[Take home message](#takehome1)
+
+[Homework](#hw1)
 
 ---
+name: general_info
 
 # General Information
-
-
 
 - Zoom class
 - Website for material
@@ -49,6 +58,7 @@ class: center, middle, inverse, title-slide
 
 ---
 
+
 # Section 1: Definitions and Objectives
 
 &lt;div align="center"&gt;
@@ -59,13 +69,13 @@ class: center, middle, inverse, title-slide
 
 
 ---
-
+name: def1
 # Definition
 
 .content-box-stand[
 **Definition**
 
-Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *data analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.
+Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Data Analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.
 ]
 
 ---
@@ -73,6 +83,8 @@ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *da
 # Definition
 
 .content-box-stand[
+**Definition**
+
 - Statistics is a science that proposes a wide range of approaches and tools to perform data analysis.
 - Nowadays, while Data Analysis remains a set of methods for extracting (useful) information from suitably collected data, the statistical methods have evolved into more computer sciences (programming) and less mathematics (unless you are a researcher in statistics). 
 
@@ -87,16 +99,10 @@ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *da
 # Definition
 
 .content-box-stand[
-
 **Axiom 1**
 
 Data is only a partial representation of the truth.
 ]
-
----
-
-# Definition
-
 .content-box-stand[
 **Data collection**
 
@@ -105,13 +111,15 @@ Data is only a partial representation of the truth.
 - The way they are collected (what type of measurement is taken on what or whom), when they are collected (date, interval of time), who has collected then ((semi)-automatically, through lab experiments, interviews, etc.) constitute too many arbitrary data collection factors for assuming that the *whole* information has been collected.
 - In general and depending on the information that is of interest, collecting the *whole* information is simply impossible.]
 
+
 ---
+name: ex1
 
 # .col-ex[Leading Example]
 
 .content-box-ex[
 
-.col-ex[**Example 1**]
+**.col-ex[Example 1]**
 
 A simple question that might be of interest at a strategic level for the university authorities would be to evaluate the **proportion a female students** enrolled at the University, in a given program, in a minor or in a given class. Let's consider the simplest case of the proportion of female students in a given class, like the one you are attending.
 ]
@@ -124,7 +132,7 @@ A simple question that might be of interest at a strategic level for the univers
 
 .content-box-vot[
 
-.col-vot[**Voting Question 1**]
+**.col-vot[Voting Question 1]**
 
 What proportion are we talking about?
 
@@ -145,16 +153,10 @@ What proportion are we talking about?
 
 .content-box-vot[
 
-.col-vot[**Voting Question 2**]
+**.col-vot[Voting Question 2]**
 
-What proportion are we talking about?
 
-1. The proportion of today's class?
-2. The proportion for this academic year?
-3. The proportion for all academic years in the past?
-4. The proportion for all academic years in the past and in the future?
-5. All of them?
-6. None of them?
+
 
 
 
@@ -166,7 +168,7 @@ What proportion are we talking about?
 
 .content-box-ex[
 
-.col-ex[**Example 1 (cont.)**]
+**.col-ex[Example 1 (cont.)]**
 
 - Getting the information for today's proportion, this academic year's proportion and also for the past years is feasible (although not always possible) with certainty.
 - Getting the information for the *universal* proportion cannot be done with full certainty.
@@ -181,7 +183,7 @@ What proportion are we talking about?
 
 .content-box-vot[
 
-.col-vot[**Voting Question 3**]
+**.col-vot[Voting Question 3]**
 
 What is the advantage of having a (non exact) universal proportion with respect to an exact proportion but only relative to when and on whom it is measured?
 
@@ -201,7 +203,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 .content-box-ex[
 
-.col-ex[**Example 1 (cont.)**]
+**.col-ex[Example 1 (cont.)]**
 
 1. Actually, there exists a trade-off between being certain about insignificant matters, and being uncertain about significant ones.
 2. It obviously depends on the degree of uncertainty brought in by the *inferential* process, i.e. how can one use the data that is just a partial representation of the truth (see Axiom 1) to learn something about the *universal quantities* (i.e. the truth).
@@ -220,7 +222,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 **.col-ex[Illustration 1]**
 
-- From the program's records of last academic year, we know that there were 377 students enrolled in this class, with 226 of them being female students.
+- From the program's records of last academic year, we know that there were `\(377\)` students enrolled in this class, with `\(226\)` of them being female students.
 - The (exact) proportion last year is therefore `\(226/377=0.5994695\)`, *i.e.* `\(59.94695\%\)`.
 - The chances that we observe the same proportion this year is (almost) nul.
 - But it should not be too far, if we suppose that a universal proportion exists that does not change with time.
@@ -243,7 +245,7 @@ Suppose that during a class (last year), where not all student attended, the pro
 ]
 
 ---
-
+name: sim1
 # .col-sim[💻 Simulation Study]
 
 .content-box-sim[
@@ -291,8 +293,8 @@ How many sets (combinations) of different students are possible?
 
 1. One.
 2. A lot.
-3. 300.
-4. 377.
+3. `\(300\)`
+4. `\(377\)`
 5. I don't know.
 
 ]
@@ -311,7 +313,7 @@ How many sets (combinations) of different students are possible?
 
 
 ```r
-# Simulation
+# Simulation 
 sample_size = c(50,100,200,300)
 pop = c(rep(1,226), rep(0,151))
 iter = 100
@@ -349,6 +351,7 @@ abline(h = mean(pop), col = "blue4")
 ![](course_intro_statistics_slides_files/figure-html/unnamed-chunk-3-1.png)&lt;!-- --&gt;
 
 ---
+name: takehome1
 # 💡️ Take home message
 
 .content-box-stand[
@@ -420,7 +423,7 @@ Today, statistical methods are applied in all fields that involve decision makin
 ]
 
 ---
-
+name: hw1
 # 📝  Homework
 
 .content-box-stand[
