@@ -94,18 +94,25 @@ name: Definition
 
 # Definition
 
-.pull-left-narrow[.center[`r icon::fa("book", size = 3)`]]
+.pull-left-narrow[.center[
+# 📌]]
 
-.pull-right-wide[ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Data Analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.]
+.pull-right-wide[ 
+**Definition**
+
+Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Data Analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.]
 
 
 ---
 
 # Definition
 
-.pull-left-narrow[.center[`r icon::fa("book", size = 3)`]]
+.pull-left-narrow[.center[
+# 📌]]
 
 .pull-right-wide[
+
+**Definition**
 
 - Statistics is a science that proposes a wide range of approaches and tools to perform data analysis.
 - Nowadays, while Data Analysis remains a set of methods for extracting (useful) information from suitably collected data, the statistical methods have evolved into more computer sciences (programming) and less mathematics (unless you are a researcher in statistics). 
@@ -124,19 +131,29 @@ name: Definition
 
 # Definition
 
-.pull-left-narrow[.center[icon axiom]]
+
+.pull-left-narrow[.center[
+#📍]]
+
+
 
 .pull-right-wide[
-- Data is only a partial representation of the truth.]
+**Axiom 1**
 
-.pull-left-narrow[.center[`r icon::fa("book", size = 3)`]]
+- Data is only a partial representation of the truth.
+]
 
+.pull-left-narrow[.center[
+# 📌]]
 
 .pull-right-wide[
+**Data Collection**
 - Data are collected (automatically), possibly in huge quantities, for a given purpose.
 - The way they are collected (what type of measurement is taken on what or whom), when they are collected (date, interval of time), who has collected then ((semi)-automatically, through lab experiments, interviews, etc.) constitute too many arbitrary data collection factors for assuming that the *whole* information has been collected.
 - In general and depending on the information that is of interest, collecting the *whole* information is simply impossible.
 ]
+
+
 
 
 ---
@@ -156,9 +173,9 @@ A simple question that might be of interest at a strategic level for the univers
 ]
 
 
-
-
 ---
+class: inverse
+
 
 # Leading Example
 
@@ -178,7 +195,11 @@ What proportion are we talking about?
 ]
 
 
+
+
 ---
+class: inverse
+
 
 # Leading Example
 
@@ -222,6 +243,7 @@ What proportion would we prefer to inquire about?
 
 
 ---
+class: inverse
 
 
 # .col-ex[Leading Example]
@@ -284,6 +306,10 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 ---
 
+
+class: inverse
+
+
 #  Simulation Study
 
 .pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`️]]
@@ -308,7 +334,7 @@ name: sim1
 
 # Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 3)`️]]
+.pull-left-narrow[.center[`r icon::fa("r-project", size = 3, color = "#246ABE")`️]]
 
 .pull-right-wide[
 
@@ -330,7 +356,7 @@ We will first suppose that, for the last ingredient, the fact of attending the c
 
 # Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 3)`️]]
+.pull-left-narrow[.center[`r icon::fa("r-project", size = 3, color = "#246ABE")`️]]
 
 .right-column[
 
@@ -347,6 +373,7 @@ One can also do this simulation study for different values (i.e. many) of the nu
 
 
 ---
+class: inverse
 
 # .col-sim[Simulation Study]
 
@@ -369,7 +396,7 @@ How many sets (combinations) of different students are possible?
 ---
 
 
-## `r icon::fa("r-project", size = 2)` Simulation study
+## `r icon::fa("r-project", size = 2, color = "#246ABE")` Simulation study
 
 .panelset[
 .panel[.panel-name[Animation]
@@ -527,6 +554,34 @@ name: hw1
 
 # Icon per section
 
+.pull-left-narrow[.center[📝]]
+.pull-right-wide[Homework]
+
+<br>
+
+.pull-left-narrow[.center[💡]]
+.pull-right-wide[Take Home]
+
+<br>
 
 
+.pull-left-narrow[.center[📌]]
 
+.pull-right-wide[Definition]
+
+<br>
+
+.pull-left-narrow[.center[📍]]
+
+.pull-right-wide[Axiom]
+
+<br>
+
+
+.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`️]]
+.pull-right-wide[Voting question]
+
+<br>
+
+.pull-left-narrow[.center[`r icon::fa("r-project", size = 2, color = "#246ABE")` ️]]
+.pull-right-wide[Simulation study]
