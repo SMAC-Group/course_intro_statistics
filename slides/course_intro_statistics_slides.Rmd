@@ -1,7 +1,7 @@
 ---
 title: "Introduction to Statistics<br/>Introduction to Data Analytics"
 author: "Maria-Pia Victoria-Feser"
-institute: "University of Geneva | Research Center for Statistics"
+institute: "University of Geneva"
 date: "`r format(Sys.time(), '%B, %Y')`"
 output:
   xaringan::moon_reader:
@@ -32,6 +32,7 @@ output:
 ```{r xaringan-tile-view, echo=FALSE}
 xaringanExtra::use_tile_view()
 xaringanExtra::use_panelset()
+xaringanExtra::use_clipboard()
 library(fontawesome)
 ```
 
@@ -57,7 +58,7 @@ name: general_info
 
 # General Information
 
-.pull-left-narrow[.center[`r icon::fa("info-circle", size = 2)`]
+.pull-left-narrow[.center[`r icon::fa("info-circle", size = 3)`]
 ]
 
 .pull-right-wide[
@@ -93,7 +94,7 @@ name: Definition
 
 # Definition
 
-.pull-left-narrow[.center[`r icon::fa("book", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("book", size = 3)`]]
 
 .pull-right-wide[ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Data Analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.]
 
@@ -102,7 +103,7 @@ name: Definition
 
 # Definition
 
-.pull-left-narrow[.center[`r icon::fa("book", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("book", size = 3)`]]
 
 .pull-right-wide[
 
@@ -128,7 +129,7 @@ name: Definition
 .pull-right-wide[
 - Data is only a partial representation of the truth.]
 
-.pull-left-narrow[.center[`r icon::fa("book", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("book", size = 3)`]]
 
 
 .pull-right-wide[
@@ -143,7 +144,7 @@ name: ex1
 
 # Leading Example
 
-.pull-left-narrow[.center[`r icon::fa("file-alt", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("file-alt", size = 3)`]]
 
 
 
@@ -161,7 +162,7 @@ A simple question that might be of interest at a strategic level for the univers
 
 # Leading Example
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`]]
 
 .pull-right-wide[
 **Voting Question 1**
@@ -181,7 +182,7 @@ What proportion are we talking about?
 
 # Leading Example
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`]]
 
 .pull-right-wide[
 **Voting Question 2**
@@ -205,7 +206,7 @@ What proportion would we prefer to inquire about?
 
 
 
-.pull-left-narrow[.center[`r icon::fa("file-alt", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("file-alt", size = 3)`]]
 
 .pull-right-wide[
 
@@ -226,14 +227,14 @@ What proportion would we prefer to inquire about?
 # .col-ex[Leading Example]
 
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`]]
 
 .pull-right-wide[
 **.col-vot[Voting Question 3]**
 
 What is the advantage of having a (non exact) universal proportion with respect to an exact proportion but only relative to when and on whom it is measured?
 
-1. There is no advantage.
+1. There is no advantage.o
 2. It's worse than relying on something we know with certainty.
 3. We can use the universal proportion to predict what is going to happen next year (or in general in the future).
 4. The universal proportion provides a kind of *average* across all years (past and future), so that it is more informative. 
@@ -247,7 +248,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 
 
-.pull-left-narrow[.center[`r icon::fa("file-alt", size = 2)`]]
+.pull-left-narrow[.center[`r icon::fa("file-alt", size = 3)`]]
 
 .pull-right-wide[
 **Example 1 (cont.)**
@@ -264,7 +265,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 # Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("image", size = 2)`️]]
+.pull-left-narrow[.center[`r icon::fa("image", size = 3)`️]]
 
 .pull-right-wide[
 **Illustration 1**
@@ -285,7 +286,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 #  Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`️]]
+.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`️]]
 
 .pull-right-wide[
 **Voting Question 4**
@@ -307,7 +308,7 @@ name: sim1
 
 # Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 2)`️]]
+.pull-left-narrow[.center[`r icon::fa("r-project", size = 3)`️]]
 
 .pull-right-wide[
 
@@ -329,7 +330,7 @@ We will first suppose that, for the last ingredient, the fact of attending the c
 
 # Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 2)`️]]
+.pull-left-narrow[.center[`r icon::fa("r-project", size = 3)`️]]
 
 .right-column[
 
@@ -350,7 +351,7 @@ One can also do this simulation study for different values (i.e. many) of the nu
 # .col-sim[Simulation Study]
 
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`️]]
+.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`️]]
 
 .pull-right-wide[
 **Voting Question 5**
@@ -367,17 +368,17 @@ How many sets (combinations) of different students are possible?
 
 ---
 
-# Simulation Study
 
-![](gif_intro_stats/animation.gif)
+## `r icon::fa("r-project", size = 2)` Simulation study
+
+.panelset[
+.panel[.panel-name[Animation]
+
+![:scale 70%](gif_intro_stats/animation.gif)
+] <!---->
 
 
-
-
----
-
-# Simulation Study
-
+.panel[.panel-name[`R` Code]
 ```{r, fig.height= 4}
 # Simulation 
 sample_size = c(50,100,200,300)
@@ -387,37 +388,36 @@ phat_mat = matrix(NA, ncol = iter, nrow = length(sample_size))
 counter = 12345
 for(sample_size_i in sample_size){
   for(iter_i in seq(iter)){
-    # draw sample
     set.seed(counter)
-    sample_i = sample(pop, size = sample_size_i)
-    # compute phat
-    phat_i = mean(sample_i)
+    sample_i = sample(pop, size = sample_size_i) # draw sample
+    phat_i = mean(sample_i) # compute phat
     counter = counter+1
-    # save phat
-    phat_mat[which(sample_size == sample_size_i), iter_i] = phat_i
+    phat_mat[which(sample_size == sample_size_i), iter_i] = phat_i # save phat
   }
 }
 ```
+] <!---->
 
----
-
-#  Simulation Study results
-
-```{r, fig.height = 4}
+.panel[.panel-name[Graphs]
+```{r, fig.height= 4, echo =F, height = 14}
 par(mar = c(5.1, 5.5, 4.1, 2.1))
 boxplot(phat_mat, use.cols = F, 
         names=c("50", "100", "200", "300"), ylab = expression(hat(p)),
         xlab = "Sample size", main= bquote("Distribution of " ~ hat(p)))
 abline(h = mean(pop), col = "blue4")
 ```
+] <!---->
+
+] <!--end of panelset-->
 
 ---
 name: takehome1
-# 💡️ Take home message
+#️ Take home message
+
+.pull-left-narrow[.center[
+ #💡]]
 
 
-
-.pull-left-narrow[.center[💡️]]
 
 .pull-right-wide[
 **What can we learn?**
@@ -436,9 +436,12 @@ name: takehome1
 ---
 
 
-# 💡️ Take home message
+#️ Take home message
 
-.content-box-stand[
+.pull-left-narrow[.center[
+ #💡]]
+
+.pull-right-wide[
 
 **Can we go further?**
 
@@ -448,14 +451,19 @@ name: takehome1
 - If we have the proportions of female students attending the course for the last five years, can we infer about of possible change (increase, decrease) with time of this proportion?
 
 
+
 ]
+
 
 ---
 
 
-# 💡 Take home message
+# Take home message
 
-.content-box-stand[
+.pull-left-narrow[.center[
+ #💡]]
+
+.pull-right-wide[
 **Yes we can!**
 
 For that we will need to learn about:
@@ -470,10 +478,13 @@ For that we will need to learn about:
 ---
 
 
-# 💡 Take home message
+# Take home message
 
 
-.content-box-stand[
+.pull-left-narrow[.center[
+ #💡]]
+
+.pull-right-wide[
 **Objectives**
 
 Today, statistical methods are applied in all fields that involve decision making, for making accurate inferences from a collated body of data and for making decisions in the face of uncertainty based on statistical methodology. To achieve that, we need to:
@@ -490,9 +501,12 @@ Today, statistical methods are applied in all fields that involve decision makin
 
 ---
 name: hw1
-# 📝  Homework
+# Homework
 
-.content-box-stand[
+.pull-left-narrow[.center[
+ #📝]]
+
+.pull-right-wide[
 
 **Homework**
 
@@ -511,18 +525,8 @@ name: hw1
 ---
 
 
-# Colors per section
+# Icon per section
 
-.col-hist[Historical notes]
 
-.col-optio[Optional section]
-
-.col-stand[Standard slides]
-
-.col-simu[Simulation exercises]
-
-.col-vot[Voting questions]
-
-.col-ex[Examples and illustrations]
 
 
