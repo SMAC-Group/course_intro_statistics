@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+  <head>
+    <title>Introduction to Statistics Introduction to Data Analytics</title>
+    <meta charset="utf-8" />
+    <meta name="author" content="Maria-Pia Victoria-Feser" />
+    <script src="libs/header-attrs-2.5/header-attrs.js"></script>
+    <link href="libs/remark-css-0.0.1/default.css" rel="stylesheet" />
+    <link href="libs/tile-view-0.2.4/tile-view.css" rel="stylesheet" />
+    <script src="libs/tile-view-0.2.4/tile-view.js"></script>
+    <link href="libs/panelset-0.2.4/panelset.css" rel="stylesheet" />
+    <script src="libs/panelset-0.2.4/panelset.js"></script>
+    <link href="libs/font-awesome-5.3.1/css/fontawesome-all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/mytheme.css" type="text/css" />
+    <link rel="stylesheet" href="css/mytheme-fonts.css" type="text/css" />
+  </head>
+  <body>
+    <textarea id="source">
+class: center, middle, inverse, title-slide
+
+# Introduction to Statistics<br/>Introduction to Data Analytics
+### Maria-Pia Victoria-Feser
+### University of Geneva | Research Center for Statistics
+### November, 2020
+
+---
+
+
+
+
+
+# Table of Content
+
+[General Information](#general_info)
+
+[Definitions](#def1)
+
+[Leading Example](#ex1)
+
+[Simulation study](#sim1)
+
+[Take home message](#takehome1)
+
+[Homework](#hw1)
+
+
+---
+name: general_info
+
+
+
+# General Information
+
+.pull-left-narrow[.center[<i class="fas  fa-info-circle fa-2x "></i>]
+]
+
+.pull-right-wide[
+
+- Zoom class
+- Website for material
+- References?
+- Access to R
+- Time table
+- Office hours
+- Registration to practicals
+- Class participation (online quiz)
+- Exams
+- Helpdesk (technical, R support, content, evaluations, don't spam mailboxes!)
+]
+
+---
+
+
+# Section 1: Definitions and Objectives
+
+&lt;div align="center"&gt;
+
+&lt;iframe width="660" height="415" src="https://www.youtube.com/embed/i2jwZcWicSY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen&gt;&lt;/iframe&gt;
+
+&lt;/div&gt;
+
+
+---
+
+name: Definition
+
+
+# Definition
+
+.pull-left-narrow[.center[<i class="fas  fa-book fa-2x "></i>]]
+
+.pull-right-wide[ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Data Analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.]
+
+
+---
+
+# Definition
+
+.pull-left-narrow[.center[<i class="fas  fa-book fa-2x "></i>]]
+
+.pull-right-wide[
+
+- Statistics is a science that proposes a wide range of approaches and tools to perform data analysis.
+- Nowadays, while Data Analysis remains a set of methods for extracting (useful) information from suitably collected data, the statistical methods have evolved into more computer sciences (programming) and less mathematics (unless you are a researcher in statistics). 
+
+- Also, the available data come into huge quantities, therefore requiring more automatized procedures, which are called *data analytics* (just to make it more fancy).
+
+- Hence, an up-to-date class of *Introduction to Statistics* can also be called *Introduction to Data Analytics*. 
+
+]
+
+
+
+
+
+---
+
+# Definition
+
+.pull-left-narrow[.center[icon axiom]]
+
+.pull-right-wide[
+- Data is only a partial representation of the truth.]
+
+.pull-left-narrow[.center[<i class="fas  fa-book fa-2x "></i>]]
+
+
+.pull-right-wide[
+- Data are collected (automatically), possibly in huge quantities, for a given purpose.
+- The way they are collected (what type of measurement is taken on what or whom), when they are collected (date, interval of time), who has collected then ((semi)-automatically, through lab experiments, interviews, etc.) constitute too many arbitrary data collection factors for assuming that the *whole* information has been collected.
+- In general and depending on the information that is of interest, collecting the *whole* information is simply impossible.
+]
+
+
+---
+name: ex1
+
+# Leading Example
+
+.pull-left-narrow[.center[<i class="fas  fa-file-alt fa-2x "></i>]]
+
+
+
+.pull-right-wide[
+**Example 1**
+
+A simple question that might be of interest at a strategic level for the university authorities would be to evaluate the **proportion a female students** enrolled at the University, in a given program, in a minor or in a given class. Let's consider the simplest case of the proportion of female students in a given class, like the one you are attending.
+
+]
+
+
+
+
+---
+
+# Leading Example
+
+.pull-left-narrow[.center[<i class="fas  fa-hand-point-up fa-2x "></i>]]
+
+.pull-right-wide[
+**Voting Question 1**
+
+What proportion are we talking about?
+
+1. The proportion of today's class?
+2. The proportion for this academic year?
+3. The proportion for all academic years in the past?
+4. The proportion for all academic years in the past and in the future?
+5. All of them?
+6. None of them?
+]
+
+
+---
+
+# Leading Example
+
+.pull-left-narrow[.center[<i class="fas  fa-hand-point-up fa-2x "></i>]]
+
+.pull-right-wide[
+**Voting Question 2**
+
+What proportion would we prefer to inquire about?
+
+1. The proportion of today's class?
+2. The proportion for this academic year?
+3. The proportion for all academic years in the past?
+4. The proportion for all academic years in the past and in the future?
+5. All of them?
+6. None of them?
+]
+
+
+
+---
+
+
+# Leading Example
+
+
+
+.pull-left-narrow[.center[<i class="fas  fa-file-alt fa-2x "></i>]]
+
+.pull-right-wide[
+
+**Example 1 (cont.)**
+
+- Getting the information for today's proportion, this academic year's proportion and also for the past years is feasible (although not always possible) with certainty.
+- Getting the information for the *universal* proportion cannot be done with full certainty.
+- One can however extrapolate or *infer* what the *universal* proportion is, from the available information, i.e. current (and past) records.
+]
+
+
+
+
+
+---
+
+
+# .col-ex[Leading Example]
+
+
+.pull-left-narrow[.center[<i class="fas  fa-hand-point-up fa-2x "></i>]]
+
+.pull-right-wide[
+**.col-vot[Voting Question 3]**
+
+What is the advantage of having a (non exact) universal proportion with respect to an exact proportion but only relative to when and on whom it is measured?
+
+1. There is no advantage.
+2. It's worse than relying on something we know with certainty.
+3. We can use the universal proportion to predict what is going to happen next year (or in general in the future).
+4. The universal proportion provides a kind of *average* across all years (past and future), so that it is more informative. 
+5. I feel like there is an advantage, but I don't know which one.
+]
+
+
+---
+
+# Leading Example
+
+
+
+.pull-left-narrow[.center[<i class="fas  fa-file-alt fa-2x "></i>]]
+
+.pull-right-wide[
+**Example 1 (cont.)**
+
+1. Actually, there exists a trade-off between being certain about insignificant matters, and being uncertain about significant ones.
+2. It obviously depends on the degree of uncertainty brought in by the *inferential* process, i.e. how can one use the data that is just a partial representation of the truth (see Axiom 1) to learn something about the *universal quantities* (i.e. the truth).
+3. The objective of this introductory class is to learn why, how and when considering *universal* quantities is useful to optimize (i.e. increase) the information provided in the available data.
+
+]
+
+
+
+---
+
+# Simulation Study
+
+.pull-left-narrow[.center[<i class="fas  fa-image fa-2x "></i>️]]
+
+.pull-right-wide[
+**Illustration 1**
+
+- From the program's records of last academic year, we know that there were `\(377\)` students enrolled in this class, with `\(226\)` of them being female students.
+- The (exact) proportion last year is therefore `\(226/377=0.5994695\)`, *i.e.* `\(59.94695\%\)`.
+- The chances that we observe the same proportion this year is (almost) nul.
+- But it should not be too far, if we suppose that a universal proportion exists that does not change with time.
+
+
+
+]
+
+
+
+
+---
+
+#  Simulation Study
+
+.pull-left-narrow[.center[<i class="fas  fa-hand-point-up fa-2x "></i>️]]
+
+.pull-right-wide[
+**Voting Question 4**
+
+Suppose that during a class (last year), where not all student attended, the proportion of female students is counted. What is this proportion?
+
+1. Exactly `\(59.94695\%\)` ?
+2. More than `\(59.94695\%\)` ?
+3. Less than `\(59.94695\%\)`?
+4. I don't known.
+
+]
+
+
+
+
+---
+name: sim1
+
+# Simulation Study
+
+.pull-left-narrow[.center[<i class="fab  fa-r-project fa-2x "></i>️]]
+
+.pull-right-wide[
+
+
+We are able, using a statistical software like `R` ([see the `R` Project for Statistical Computing](https://www.r-project.org/)), to simulate the situation. For that, we need the following ingredients:
+  
+- The total number of students that could attend the class (i.e. `\(377\)`).
+- Among these ones, the total number of female students (i.e. `\(226\)`).
+- The number (or proportion) of students that attend the particular class (unknown quantity, but we can try several values).
+- If the fact of attending the class or not, depends on the student's gender. 
+
+We will first suppose that, for the last ingredient, the fact of attending the class does not depend on the gender.
+
+]
+
+
+
+---
+
+# Simulation Study
+
+.pull-left-narrow[.center[<i class="fab  fa-r-project fa-2x "></i>️]]
+
+.right-column[
+
+Say we do the experiment for a number `\(n=300\)` of students attending the class. The simulation study does the following:
+- Put the students (their records) in a random order.
+- Take the first `\(n\)` ones.
+- Provides the number of female students among these `\(n\)` students.
+
+One can also do this simulation study for different values (i.e. many) of the number `\(n\)` of students attending the class!
+
+]
+
+
+
+
+---
+
+# .col-sim[Simulation Study]
+
+
+.pull-left-narrow[.center[<i class="fas  fa-hand-point-up fa-2x "></i>️]]
+
+.pull-right-wide[
+**Voting Question 5**
+
+How many sets (combinations) of different students are possible?
+
+1. One.
+2. A lot.
+3. `\(300\)`
+4. `\(377\)`
+5. I don't know.
+]
+
+
+---
+
+# Simulation Study
+
+![](gif_intro_stats/animation.gif)
+
+
+
+
+---
+
+# Simulation Study
+
+
+```r
+# Simulation 
+sample_size = c(50,100,200,300)
+pop = c(rep(1,226), rep(0,151))
+iter = 100
+phat_mat = matrix(NA, ncol = iter, nrow = length(sample_size))
+counter = 12345
+for(sample_size_i in sample_size){
+  for(iter_i in seq(iter)){
+    # draw sample
+    set.seed(counter)
+    sample_i = sample(pop, size = sample_size_i)
+    # compute phat
+    phat_i = mean(sample_i)
+    counter = counter+1
+    # save phat
+    phat_mat[which(sample_size == sample_size_i), iter_i] = phat_i
+  }
+}
+```
+
+---
+
+#  Simulation Study results
+
+
+```r
+par(mar = c(5.1, 5.5, 4.1, 2.1))
+boxplot(phat_mat, use.cols = F, 
+        names=c("50", "100", "200", "300"), ylab = expression(hat(p)),
+        xlab = "Sample size", main= bquote("Distribution of " ~ hat(p)))
+abline(h = mean(pop), col = "blue4")
+```
+
+![](course_intro_statistics_slides_files/figure-html/unnamed-chunk-2-1.png)&lt;!-- --&gt;
+
+---
+name: takehome1
+# 💡️ Take home message
+
+
+
+.pull-left-narrow[.center[💡️]]
+
+.pull-right-wide[
+**What can we learn?**
+
+- There are many situations where the full information is not available (i.e. the proportion of female students attending a particular class).
+- If we know something about the universal quantity of interest (e.g. the proportion of female students enrolled in the course), then we can simulate the different possible outcomes (proportions).
+- Hence, different simulated (observed) outcomes (proportions) are related to the same universal quantity of interest.
+- This happens because of the random selection of the group of students attending a particular class *sample*.
+- We can also do the simulation study by varying some unknown parameters (e.g. the number of student attending a particular class).
+
+]
+
+
+
+
+---
+
+
+# 💡️ Take home message
+
+.content-box-stand[
+
+**Can we go further?**
+
+
+- Suppose that the proportion of female student enrolled in the course is unknown, but we only have information on the proportion of female students attending a particular class, can we do the reverse simulation study?
+- Or more generally, suppose we known the proportions of female students attending the course for the last two years (which are different), can we use this information to infer about the universal proportion, i.e. the one from which these two observed proportions are possible outcomes?
+- If we have the proportions of female students attending the course for the last five years, can we infer about of possible change (increase, decrease) with time of this proportion?
+
+
+]
+
+---
+
+
+# 💡 Take home message
+
+.content-box-stand[
+**Yes we can!**
+
+For that we will need to learn about:
+
+- **Probability Models** (introduction): how to measure uncertainty, in order to capture randomness. 
+- **Descriptive Statistics**: How to look at the available data in order to make the links between the data and the models.
+- **Statistical Inference** How to use the probability models together with the available data to extract information about the (universal) quantities of interest while controlling the errors due to the random processes.
+
+]
+
+
+---
+
+
+# 💡 Take home message
+
+
+.content-box-stand[
+**Objectives**
+
+Today, statistical methods are applied in all fields that involve decision making, for making accurate inferences from a collated body of data and for making decisions in the face of uncertainty based on statistical methodology. To achieve that, we need to:
+
+
+1. Ask the right questions.
+2. Collect useful data.
+3. Summarize the data.
+4. Make decisions and generalizations based on the data.
+5. Turn the data and decisions into new knowledge.
+
+
+]
+
+---
+name: hw1
+# 📝  Homework
+
+.content-box-stand[
+
+**Homework**
+
+
+
+- Follow an online introductory class for `R`. .red[To do: find one.]
+- Install `R` in your laptop, as well as the package .red[??? that can be found at ???]
+- Reproduce the Simulation Study .col-sim[Simulation 1]
+- Ask questions to the TAs during the exercise classes.
+- Increase your statistical thinking skills (optional): watch the video `HansDataVisu.mov`.
+- The role of statistics and data analysis in data science: [The Data Scientist - 60 Second Data Science](https://youtu.be/i2jwZcWicSY)
+
+
+]
+
+---
+
+
+# Colors per section
+
+.col-hist[Historical notes]
+
+.col-optio[Optional section]
+
+.col-stand[Standard slides]
+
+.col-simu[Simulation exercises]
+
+.col-vot[Voting questions]
+
+.col-ex[Examples and illustrations]
+
+
+    </textarea>
+<style data-target="print-only">@media screen {.remark-slide-container{display:block;}.remark-slide-scaler{box-shadow:none;}}</style>
+<script src="https://remarkjs.com/downloads/remark-latest.min.js"></script>
+<script src="macros.js"></script>
+<script>var slideshow = remark.create({
+"highlightStyle": "github",
+"highlightLines": true,
+"countIncrementalSlides": false,
+"ratio": "16:9",
+"slideNumberFormat": "<div class=\"progress-bar-container\">\n  <div class=\"progress-bar\" style=\"width: calc(%current% / %total% * 100%);\">\n  </div>\n</div>\n"
+});
+if (window.HTMLWidgets) slideshow.on('afterShowSlide', function (slide) {
+  window.dispatchEvent(new Event('resize'));
+});
+(function(d) {
+  var s = d.createElement("style"), r = d.querySelector(".remark-slide-scaler");
+  if (!r) return;
+  s.type = "text/css"; s.innerHTML = "@page {size: " + r.style.width + " " + r.style.height +"; }";
+  d.head.appendChild(s);
+})(document);
+
+(function(d) {
+  var el = d.getElementsByClassName("remark-slides-area");
+  if (!el) return;
+  var slide, slides = slideshow.getSlides(), els = el[0].children;
+  for (var i = 1; i < slides.length; i++) {
+    slide = slides[i];
+    if (slide.properties.continued === "true" || slide.properties.count === "false") {
+      els[i - 1].className += ' has-continuation';
+    }
+  }
+  var s = d.createElement("style");
+  s.type = "text/css"; s.innerHTML = "@media print { .has-continuation { display: none; } }";
+  d.head.appendChild(s);
+})(document);
+// delete the temporary CSS (for displaying all slides initially) when the user
+// starts to view slides
+(function() {
+  var deleted = false;
+  slideshow.on('beforeShowSlide', function(slide) {
+    if (deleted) return;
+    var sheets = document.styleSheets, node;
+    for (var i = 0; i < sheets.length; i++) {
+      node = sheets[i].ownerNode;
+      if (node.dataset["target"] !== "print-only") continue;
+      node.parentNode.removeChild(node);
+    }
+    deleted = true;
+  });
+})();
+(function() {
+  "use strict"
+  // Replace <script> tags in slides area to make them executable
+  var scripts = document.querySelectorAll(
+    '.remark-slides-area .remark-slide-container script'
+  );
+  if (!scripts.length) return;
+  for (var i = 0; i < scripts.length; i++) {
+    var s = document.createElement('script');
+    var code = document.createTextNode(scripts[i].textContent);
+    s.appendChild(code);
+    var scriptAttrs = scripts[i].attributes;
+    for (var j = 0; j < scriptAttrs.length; j++) {
+      s.setAttribute(scriptAttrs[j].name, scriptAttrs[j].value);
+    }
+    scripts[i].parentElement.replaceChild(s, scripts[i]);
+  }
+})();
+(function() {
+  var links = document.getElementsByTagName('a');
+  for (var i = 0; i < links.length; i++) {
+    if (/^(https?:)?\/\//.test(links[i].getAttribute('href'))) {
+      links[i].target = '_blank';
+    }
+  }
+})();
+// adds .remark-code-has-line-highlighted class to <pre> parent elements
+// of code chunks containing highlighted lines with class .remark-code-line-highlighted
+(function(d) {
+  const hlines = d.querySelectorAll('.remark-code-line-highlighted');
+  const preParents = [];
+  const findPreParent = function(line, p = 0) {
+    if (p > 1) return null; // traverse up no further than grandparent
+    const el = line.parentElement;
+    return el.tagName === "PRE" ? el : findPreParent(el, ++p);
+  };
+
+  for (let line of hlines) {
+    let pre = findPreParent(line);
+    if (pre && !preParents.includes(pre)) preParents.push(pre);
+  }
+  preParents.forEach(p => p.classList.add("remark-code-has-line-highlighted"));
+})(document);</script>
+
+<script>
+slideshow._releaseMath = function(el) {
+  var i, text, code, codes = el.getElementsByTagName('code');
+  for (i = 0; i < codes.length;) {
+    code = codes[i];
+    if (code.parentNode.tagName !== 'PRE' && code.childElementCount === 0) {
+      text = code.textContent;
+      if (/^\\\((.|\s)+\\\)$/.test(text) || /^\\\[(.|\s)+\\\]$/.test(text) ||
+          /^\$\$(.|\s)+\$\$$/.test(text) ||
+          /^\\begin\{([^}]+)\}(.|\s)+\\end\{[^}]+\}$/.test(text)) {
+        code.outerHTML = code.innerHTML;  // remove <code></code>
+        continue;
+      }
+    }
+    i++;
+  }
+};
+slideshow._releaseMath(document);
+</script>
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+(function () {
+  var script = document.createElement('script');
+  script.type = 'text/javascript';
+  script.src  = 'https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-MML-AM_CHTML';
+  if (location.protocol !== 'file:' && /^https?:/.test(script.src))
+    script.src  = script.src.replace(/^https?:/, '');
+  document.getElementsByTagName('head')[0].appendChild(script);
+})();
+</script>
+  </body>
+</html>
