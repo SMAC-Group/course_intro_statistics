@@ -22,6 +22,7 @@
 
 --my-blue:            #122140;
 --my-yellow:          #e5bf00;
+--my-darkorange:       #e38c02;
 --my-gold:            #ae8f00;
 
 --my-coral:          #903030;
@@ -200,7 +201,7 @@ pre code {
   color:              var(--my-blue);
 }
 .title-slide h3 {
-  color:              var(--my-yellow);
+  color:              var(--my-darkorange);
   font-size:          1.1em;
   text-transform:     uppercase;
 }
