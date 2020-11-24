@@ -75,6 +75,64 @@ name: general_info
 - Helpdesk (technical, R support, content, evaluations, don't spam mailboxes!)
 ]
 
+
+---
+
+
+# Icon per section
+
+.pull-left-narrow[.center[`r icon::fa("info-circle", size = 2)`]]
+.pull-right-wide[Information]
+
+<br>
+
+.pull-left-narrow[.center[`r icon::fa("file-alt", size = 2)`]]
+.pull-right-wide[Example]
+
+<br>
+
+.pull-left-narrow[.center[`r icon::fa("image", size = 2)`️]]
+.pull-right-wide[Illustration]
+
+<br>
+
+
+.pull-left-narrow[.center[📝]]
+.pull-right-wide[Homework]
+
+<br>
+
+.pull-left-narrow[.center[💡]]
+.pull-right-wide[Take Home]
+
+<br>
+
+
+.pull-left-narrow[.center[📌]]
+
+.pull-right-wide[Definition]
+
+<br>
+
+.pull-left-narrow[.center[📍]]
+
+.pull-right-wide[Axiom]
+
+<br>
+
+
+.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`️]]
+.pull-right-wide[Voting question]
+
+<br>
+
+.pull-left-narrow[.center[`r icon::fa("r-project", size = 2, color = "#246ABE")` ️]]
+.pull-right-wide[Simulation study]
+
+
+
+
+
 ---
 
 
@@ -186,11 +244,17 @@ class: inverse
 
 What proportion are we talking about?
 
+
 1. The proportion of today's class?
+
 2. The proportion for this academic year?
+
 3. The proportion for all academic years in the past?
+
 4. The proportion for all academic years in the past and in the future?
+
 5. All of them?
+
 6. None of them?
 ]
 
@@ -210,11 +274,17 @@ class: inverse
 
 What proportion would we prefer to inquire about?
 
+
 1. The proportion of today's class?
+
 2. The proportion for this academic year?
+
 3. The proportion for all academic years in the past?
+
 4. The proportion for all academic years in the past and in the future?
+
 5. All of them?
+
 6. None of them?
 ]
 
@@ -234,7 +304,9 @@ What proportion would we prefer to inquire about?
 **Example 1 (cont.)**
 
 - Getting the information for today's proportion, this academic year's proportion and also for the past years is feasible (although not always possible) with certainty.
+
 - Getting the information for the *universal* proportion cannot be done with full certainty.
+
 - One can however extrapolate or *infer* what the *universal* proportion is, from the available information, i.e. current (and past) records.
 ]
 
@@ -256,10 +328,14 @@ class: inverse
 
 What is the advantage of having a (non exact) universal proportion with respect to an exact proportion but only relative to when and on whom it is measured?
 
-1. There is no advantage.o
+1. There is no advantage.
+
 2. It's worse than relying on something we know with certainty.
+
 3. We can use the universal proportion to predict what is going to happen next year (or in general in the future).
+
 4. The universal proportion provides a kind of *average* across all years (past and future), so that it is more informative. 
+
 5. I feel like there is an advantage, but I don't know which one.
 ]
 
@@ -276,7 +352,9 @@ What is the advantage of having a (non exact) universal proportion with respect 
 **Example 1 (cont.)**
 
 1. Actually, there exists a trade-off between being certain about insignificant matters, and being uncertain about significant ones.
+
 2. It obviously depends on the degree of uncertainty brought in by the *inferential* process, i.e. how can one use the data that is just a partial representation of the truth (see Axiom 1) to learn something about the *universal quantities* (i.e. the truth).
+
 3. The objective of this introductory class is to learn why, how and when considering *universal* quantities is useful to optimize (i.e. increase) the information provided in the available data.
 
 ]
@@ -292,9 +370,13 @@ What is the advantage of having a (non exact) universal proportion with respect 
 .pull-right-wide[
 **Illustration 1**
 
+
 - From the program's records of last academic year, we know that there were $377$ students enrolled in this class, with $226$ of them being female students.
+
 - The (exact) proportion last year is therefore $226/377=0.5994695$, *i.e.* $59.94695\%$.
+
 - The chances that we observe the same proportion this year is (almost) nul.
+
 - But it should not be too far, if we suppose that a universal proportion exists that does not change with time.
 
 
@@ -319,9 +401,13 @@ class: inverse
 
 Suppose that during a class (last year), where not all student attended, the proportion of female students is counted. What is this proportion?
 
+
 1. Exactly $59.94695\%$ ?
+
 2. More than $59.94695\%$ ?
+
 3. Less than $59.94695\%$?
+
 4. I don't known.
 
 ]
@@ -342,8 +428,11 @@ name: sim1
 We are able, using a statistical software like `R` ([see the `R` Project for Statistical Computing](https://www.r-project.org/)), to simulate the situation. For that, we need the following ingredients:
   
 - The total number of students that could attend the class (i.e. $377$).
+
 - Among these ones, the total number of female students (i.e. $226$).
+
 - The number (or proportion) of students that attend the particular class (unknown quantity, but we can try several values).
+
 - If the fact of attending the class or not, depends on the student's gender. 
 
 We will first suppose that, for the last ingredient, the fact of attending the class does not depend on the gender.
@@ -362,7 +451,9 @@ We will first suppose that, for the last ingredient, the fact of attending the c
 
 Say we do the experiment for a number $n=300$ of students attending the class. The simulation study does the following:
 - Put the students (their records) in a random order.
+
 - Take the first $n$ ones.
+
 - Provides the number of female students among these $n$ students.
 
 One can also do this simulation study for different values (i.e. many) of the number $n$ of students attending the class!
@@ -426,12 +517,20 @@ for(sample_size_i in sample_size){
 ] <!---->
 
 .panel[.panel-name[Graphs]
-```{r, fig.height= 4, echo =F, height = 14}
-par(mar = c(5.1, 5.5, 4.1, 2.1))
-boxplot(phat_mat, use.cols = F, 
-        names=c("50", "100", "200", "300"), ylab = expression(hat(p)),
-        xlab = "Sample size", main= bquote("Distribution of " ~ hat(p)))
-abline(h = mean(pop), col = "blue4")
+```{r, fig.height= 4, echo =F, height = 14, message = F, warning=F}
+library(ggplot2)
+library(dplyr)
+dat <- stack(as.data.frame(t(phat_mat)))
+dat$ind = dplyr::recode(dat$ind, "V1" = "50", "V2" = "100", "V3" = "200", "V4" = "300")
+
+ggplot(dat) + 
+  geom_boxplot(aes(x = ind, y = values)) + 
+  xlab("Sample size") + 
+  ggtitle(bquote("Distribution of " ~ hat(p)~"with respect to sample size")) +
+  theme_minimal() +
+  geom_hline(yintercept = mean(pop), size = 1, color="blue4")
+
+
 ```
 ] <!---->
 
@@ -449,10 +548,18 @@ name: takehome1
 .pull-right-wide[
 **What can we learn?**
 
-- There are many situations where the full information is not available (i.e. the proportion of female students attending a particular class).
-- If we know something about the universal quantity of interest (e.g. the proportion of female students enrolled in the course), then we can simulate the different possible outcomes (proportions).
-- Hence, different simulated (observed) outcomes (proportions) are related to the same universal quantity of interest.
+
+- There are many situations where the full information is not available (i.e. the proportion of female students 
+attending a particular class).
+
+- If we know something about the universal quantity of interest (e.g. the proportion of female students enrolled 
+in the course), then we can simulate the different possible outcomes (proportions).
+
+- Hence, different simulated (observed) outcomes (proportions) are related to the same universal quantity of 
+interest.
+
 - This happens because of the random selection of the group of students attending a particular class *sample*.
+
 - We can also do the simulation study by varying some unknown parameters (e.g. the number of student attending a particular class).
 
 ]
@@ -474,7 +581,9 @@ name: takehome1
 
 
 - Suppose that the proportion of female student enrolled in the course is unknown, but we only have information on the proportion of female students attending a particular class, can we do the reverse simulation study?
+
 - Or more generally, suppose we known the proportions of female students attending the course for the last two years (which are different), can we use this information to infer about the universal proportion, i.e. the one from which these two observed proportions are possible outcomes?
+
 - If we have the proportions of female students attending the course for the last five years, can we infer about of possible change (increase, decrease) with time of this proportion?
 
 
@@ -491,12 +600,14 @@ name: takehome1
  #💡]]
 
 .pull-right-wide[
-**Yes we can!**
+### **Yes we can!**
 
 For that we will need to learn about:
 
 - **Probability Models** (introduction): how to measure uncertainty, in order to capture randomness. 
+
 - **Descriptive Statistics**: How to look at the available data in order to make the links between the data and the models.
+
 - **Statistical Inference** How to use the probability models together with the available data to extract information about the (universal) quantities of interest while controlling the errors due to the random processes.
 
 ]
@@ -512,15 +623,20 @@ For that we will need to learn about:
  #💡]]
 
 .pull-right-wide[
-**Objectives**
+###**Objectives**
 
 Today, statistical methods are applied in all fields that involve decision making, for making accurate inferences from a collated body of data and for making decisions in the face of uncertainty based on statistical methodology. To achieve that, we need to:
 
 
+
 1. Ask the right questions.
+
 2. Collect useful data.
+
 3. Summarize the data.
+
 4. Make decisions and generalizations based on the data.
+
 5. Turn the data and decisions into new knowledge.
 
 
@@ -549,39 +665,3 @@ name: hw1
 
 ]
 
----
-
-
-# Icon per section
-
-.pull-left-narrow[.center[📝]]
-.pull-right-wide[Homework]
-
-<br>
-
-.pull-left-narrow[.center[💡]]
-.pull-right-wide[Take Home]
-
-<br>
-
-
-.pull-left-narrow[.center[📌]]
-
-.pull-right-wide[Definition]
-
-<br>
-
-.pull-left-narrow[.center[📍]]
-
-.pull-right-wide[Axiom]
-
-<br>
-
-
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`️]]
-.pull-right-wide[Voting question]
-
-<br>
-
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 2, color = "#246ABE")` ️]]
-.pull-right-wide[Simulation study]
