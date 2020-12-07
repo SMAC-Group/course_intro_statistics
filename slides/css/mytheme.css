@@ -60,6 +60,8 @@ content: "";
 
 
 
+
+
 /*-- LINKS/ANCHORS --*/
 a {
   color:              var(--my-coral);
@@ -185,9 +187,7 @@ div.footer-link {
 .remark-code, .remark-inline-code {
   font-size:          80%;
   color:              var(--my-blue);
-  background:         var(--PaleGrey);
-  border-radius:      3px;
-  padding:            1px 1px 1px 1px;
+
 }
 
 /*-- Line highlighting within code --*/
@@ -260,23 +260,15 @@ pre code {
 .my-pink    { color:  var(--my-pink) }
 .my-hot-pink { background-color: #ff69b4 }
 
-/*-- PROGRESS BAR IN FOOTER --*/
+/*-- Slide number BAR IN FOOTER --*/
 /* https://github.com/yihui/xaringan/wiki/Progressbar */
 
-.remark-slide-number { position: inherit; }
-
-.remark-slide-number .progress-bar-container {
-  position:           absolute;
-  bottom:             0;
-  height:             5px;
-  display:            block;
-  left:               0;
-  right:              0;
-}
-
-.remark-slide-number .progress-bar {
-  height: 100%;
-  background-color: var(--DarkBlue);
+.remark-slide-number {
+  font-size: 12pt;
+  margin-bottom: -11.6px;
+  margin-right: 10px;
+  color: 	#000000; /* white */
+  opacity: 1; /* default: 0.5 */
 }
 
 /*-- EXPERIMENTAL -----------------------------------------------------------*/
@@ -330,11 +322,25 @@ pre code {
   width: 20%;
 }
 
-
+.pull-right-narrow {
+  float: right;
+  width: 20%;
+}
 
 .pull-right-wide {
   float: right;
   width: 75%;
+}
+
+.topright {
+  position: absolute;
+  top: 60px;
+  right: 250px;
+}
+
+/* define round image*/
+.circular-square {
+  border-radius: 50%;
 }
 
 /* Clear floats after the columns */

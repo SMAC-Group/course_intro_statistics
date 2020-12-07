@@ -14,16 +14,12 @@ output:
     self_contained: true
     nature:
       highlightStyle: github
-      
       highlightLines: true
       countIncrementalSlides: false
       ratio: "16:9"
       beforeInit: "macros.js"
-      slideNumberFormat: |
-        <div class="progress-bar-container">
-          <div class="progress-bar" style="width: calc(%current% / %total% * 100%);">
-          </div>
-        </div>
+
+
 
 
 
@@ -35,6 +31,8 @@ class: center, middle
 <br/>
 
 .my-blue[## Maria-Pia Victoria-Feser]
+
+.my-blue[##### This document was prepared with the help of Prof. Stéphane Guerrier, Cesare Miglioli,<br/> Lionel Voirol, Alban Moor and Jiajun Shan]
 
 .my-blue[#### Spring 2021]
 
@@ -71,12 +69,10 @@ name: general_info
 
 
 
-# General Information
+# General Information    .topright[`r icon::fa("info-circle", size = 1)`]
 
-.pull-left-narrow[.center[`r icon::fa("info-circle", size = 3)`]
-]
 
-.pull-right-wide[
+
 
 - Zoom class
 - Website for material
@@ -88,12 +84,10 @@ name: general_info
 - Class participation (online quiz)
 - Exams
 - Helpdesk (technical, R support, content, evaluations, don't spam mailboxes!)
-]
+
 
 
 ---
-
-
 
 # Section 1: Definitions and Objectives
 
@@ -107,25 +101,20 @@ name: general_info
 ---
 name: def1
 
-# Definition
+# Definition .pull-right-narrow[![:scale 80%](images/definition.jpg)] 
 
 
-.pull-left-narrow[![:scale 120%](images/definition.jpg)]
 
-.pull-right-wide[ 
 **Definition**
 
-Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Data Analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.]
+Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Data Analysis* in 1961 as: "Procedures for analyzing data, techniques for interpreting the results of such procedures, ways of planning the gathering of data to make its analysis easier, more precise or more accurate, and all the machinery and results of (mathematical) statistics which apply to analyzing data.
 
 
 ---
 
-# Definition
+# Definition .pull-right-narrow[![:scale 80%](images/definition.jpg)] 
 
 
-.pull-left-narrow[![:scale 120%](images/definition.jpg)]
-
-.pull-right-wide[
 
 **Definition**
 
@@ -136,56 +125,50 @@ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Da
 
 - Hence, an up-to-date class of *Introduction to Statistics* can also be called *Introduction to Data Analytics*. 
 
-]
+
 
 
 ---
 
-# Definition
-
-
-.pull-left-narrow[![:scale 120%](images/definition.jpg)]
+# Definition .pull-right-narrow[![:scale 80%](images/definition.jpg)] 
 
 
 
 
-.pull-right-wide[
 **Axiom 1**
 
 - Data is only a partial representation of the truth.
-]
 
 
-.pull-right-wide[
+
+
 **Data Collection**
 - Data are collected (automatically), possibly in huge quantities, for a given purpose.
 - The way they are collected (what type of measurement is taken on what or whom), when they are collected (date, interval of time), who has collected then ((semi)-automatically, through lab experiments, interviews, etc.) constitute too many arbitrary data collection factors for assuming that the *whole* information has been collected.
 - In general and depending on the information that is of interest, collecting the *whole* information is simply impossible.
-]
+
 
 
 
 
 ---
 name: ex1
-background-color: #196F3D96
+background-color: #cdfbd5
 
-# Practical Example
-
-.pull-left-narrow[![:scale 140%](images/Lead-example.png)]
+# Practical Example .pull-right-narrow[![:scale 100%](images/Lead-example.png)]
 
 
 
-.pull-right-wide[
+
 **Example 1**
 
 A simple question that might be of interest at a strategic level for the university authorities would be to evaluate the **proportion a female students** enrolled at the University, in a given program, in a minor or in a given class. Let's consider the simplest case of the proportion of female students in a given class, like the one you are attending.
 
-]
+
 
 
 ---
-background-color: #94312696
+background-color: #ffd1d1
 
 
 # Practical Example
@@ -215,7 +198,7 @@ What proportion are we talking about?
 
 
 ---
-background-color: #94312696
+background-color: #ffd1d1
 
 # Practical Example
 
@@ -243,11 +226,11 @@ What proportion would we prefer to inquire about?
 
 
 ---
-background-color: #196F3D96
+background-color: #cdfbd5
 
 # Practical Example
 
-.pull-right-wide[
+
 
 **Example 1 (cont.)**
 
@@ -256,14 +239,15 @@ background-color: #196F3D96
 - Getting the information for the *universal* proportion cannot be done with full certainty.
 
 - One can however extrapolate or *infer* what the *universal* proportion is, from the available information, i.e. current (and past) records.
-]
+
 
 
 
 
 
 ---
-background-color: #94312696
+background-color: #ffd1d1
+
 
 
 # Practical Example
@@ -289,11 +273,10 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 
 ---
-background-color:  #196F3D96
+background-color: #cdfbd5
 # Practical Example
 
 
-.pull-right-wide[
 **Example 1 (cont.)**
 
 1. Actually, there exists a trade-off between being certain about insignificant matters, and being uncertain about significant ones.
@@ -302,17 +285,16 @@ background-color:  #196F3D96
 
 3. The objective of this introductory class is to learn why, how and when considering *universal* quantities is useful to optimize (i.e. increase) the information provided in the available data.
 
-]
+
 
 
 
 ---
 
-# Simulation Study
+# Simulation Study .pull-right-narrow[![:scale 60%](images/illustration.jpg)]
 
-.pull-left-narrow[![](images/illustration.jpg)]
 
-.pull-right-wide[
+
 **Illustration 1**
 
 
@@ -326,10 +308,11 @@ background-color:  #196F3D96
 
 
 
-]
+
 
 ---
-background-color: #94312696
+background-color: #ffd1d1
+
 
 #  Simulation Study
 
@@ -358,11 +341,10 @@ Suppose that during a class (last year), where not all student attended, the pro
 ---
 name: sim1
 
-# Simulation Study
+# Simulation Study   .topright[`r icon::fa("r-project", size = 1, color = "#246ABE")`]
 
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 3, color = "#246ABE")`️]]
 
-.pull-right-wide[
+
 
 **Simulation study 1**
 
@@ -378,17 +360,15 @@ We are able, using a statistical software like `R` ([see the `R` Project for Sta
 
 We will first suppose that, for the last ingredient, the fact of attending the class does not depend on the gender.
 
-]
+
 
 
 
 ---
 
-# Simulation Study
+# Simulation Study   .topright[`r icon::fa("r-project", size = 1, color = "#246ABE")`]
 
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 3, color = "#246ABE")`️]]
 
-.right-column[
 
 **Simulation study (cont.)**
 
@@ -401,14 +381,15 @@ Say we do the experiment for a number $n=300$ of students attending the class. T
 
 One can also do this simulation study for different values (i.e. many) of the number $n$ of students attending the class!
 
-]
+
 
 
 
 
 ---
-background-color:  #94312696
-# .col-sim[Simulation Study]
+background-color: #ffd1d1
+# Simulation Study
+
 
 
 .pull-left-narrow[![](images/Voting.png)]
@@ -429,7 +410,8 @@ How many sets (combinations) of different students are possible?
 ---
 
 
-## `r icon::fa("r-project", size = 2, color = "#246ABE")` Simulation study
+# Simulation Study   .topright[`r icon::fa("r-project", size = 1, color = "#246ABE")`]
+
 
 .panelset[
 .panel[.panel-name[Animation]
@@ -490,16 +472,10 @@ Try to replicate the simulation by varying the `sample_size` and `pop` argument.
 
 
 ---
-
-
 name: takehome1
-#️ Take home message
-
-.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
+# Take home message .pull-right-narrow[![:scale 60%](images/TakeHome.jpg)]
 
 
-
-.pull-right-wide[
 **What can we learn?**
 
 
@@ -516,20 +492,16 @@ interest.
 
 - We can also do the simulation study by varying some unknown parameters (e.g. the number of student attending a particular class).
 
-]
+
 
 
 
 
 ---
+# Take home message .pull-right-narrow[![:scale 80%](images/TakeHome.jpg)]
 
 
-#️ Take home message
 
-.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
-
-
-.pull-right-wide[
 
 **Can we go further?**
 
@@ -542,18 +514,12 @@ interest.
 
 
 
-]
 
 
 ---
+# Take home message .pull-right-narrow[![:scale 80%](images/TakeHome.jpg)]
 
 
-# Take home message
-
-.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
-
-
-.pull-right-wide[
 ### **Yes we can!**
 
 For that we will need to learn about:
@@ -564,18 +530,14 @@ For that we will need to learn about:
 
 - **Statistical Inference** How to use the probability models together with the available data to extract information about the (universal) quantities of interest while controlling the errors due to the random processes.
 
-]
+
 
 
 ---
+# Take home message .pull-right-narrow[![:scale 80%](images/TakeHome.jpg)]
 
 
-# Take home message
 
-.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
-
-
-.pull-right-wide[
 ###**Objectives**
 
 Today, statistical methods are applied in all fields that involve decision making, for making accurate inferences from a collated body of data and for making decisions in the face of uncertainty based on statistical methodology. To achieve that, we need to:
@@ -593,16 +555,13 @@ Today, statistical methods are applied in all fields that involve decision makin
 5. Turn the data and decisions into new knowledge.
 
 
-]
+
 
 ---
-background-color: #62656796
+background-color: #d3d7d7
 name: hw1
-# Homework
+# Homework .pull-right-narrow[![:scale 60%](images/Homework2.jpg)]
 
-
-
-.pull-left-narrow[.center[![](images/Homework2.jpg)]]
 
 
 .pull-right-wide[
@@ -622,7 +581,7 @@ name: hw1
 ]
 
 ---
-background-color: #78421296
+background-color: #ffe8c3
 # Historical Note
 .pull-left-narrow[.center[![](images/history2.jpg)]]
 
@@ -634,11 +593,11 @@ background-color: #78421296
 ]
 
 ---
-background-color: #7D660896
+background-color: #fffac3
 class: center, middle
 
 
-# Any questions?
+# Any questions
 
 
 ![:scale 30%](images/Open-Question.jpg)
