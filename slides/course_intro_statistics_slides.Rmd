@@ -1,8 +1,8 @@
 ---
-title: "Introduction to Statistics<br/>Introduction to Data Analytics"
+title: "J1M221<br/>Introduction to Statistics<br/>Introduction to Data Analytics"
 author: "Maria-Pia Victoria-Feser"
 institute: "University of Geneva"
-date: "`r format(Sys.time(), '%B, %Y')`"
+date: "Spring 2021"
 output:
   xaringan::moon_reader:
     css: 
@@ -10,7 +10,7 @@ output:
       - css/mytheme.css
       - css/mytheme-fonts.css
     lib_dir: libs
-    seal: true
+    seal: false
     self_contained: true
     nature:
       highlightStyle: github
@@ -26,7 +26,20 @@ output:
         </div>
 
 
+
 ---
+class: center, middle
+
+
+.my-blue[#J1M221<br/>Introduction to Statistics<br/>Introduction to Data Analytics]
+<br/>
+
+.my-blue[## Maria-Pia Victoria-Feser]
+
+.my-blue[#### Spring 2021]
+
+<div class="my-logo-right"></div> 
+
 
 
 ```{r xaringan-tile-view, echo=FALSE}
@@ -36,13 +49,15 @@ xaringanExtra::use_clipboard()
 library(fontawesome)
 ```
 
+---
+
 # Table of Content
 
 [General Information](#general_info)
 
 [Definitions](#def1)
 
-[Leading Example](#ex1)
+[Practical Example](#ex1)
 
 [Simulation study](#sim1)
 
@@ -79,62 +94,6 @@ name: general_info
 ---
 
 
-# Icon per section
-
-.pull-left-narrow[.center[`r icon::fa("info-circle", size = 2)`]]
-.pull-right-wide[Information]
-
-<br>
-
-.pull-left-narrow[.center[`r icon::fa("file-alt", size = 2)`]]
-.pull-right-wide[Example]
-
-<br>
-
-.pull-left-narrow[.center[`r icon::fa("image", size = 2)`️]]
-.pull-right-wide[Illustration]
-
-<br>
-
-
-.pull-left-narrow[.center[📝]]
-.pull-right-wide[Homework]
-
-<br>
-
-.pull-left-narrow[.center[💡]]
-.pull-right-wide[Take Home]
-
-<br>
-
-
-.pull-left-narrow[.center[📌]]
-
-.pull-right-wide[Definition]
-
-<br>
-
-.pull-left-narrow[.center[📍]]
-
-.pull-right-wide[Axiom]
-
-<br>
-
-
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 2)`️]]
-.pull-right-wide[Voting question]
-
-<br>
-
-.pull-left-narrow[.center[`r icon::fa("r-project", size = 2, color = "#246ABE")` ️]]
-.pull-right-wide[Simulation study]
-
-
-
-
-
----
-
 
 # Section 1: Definitions and Objectives
 
@@ -146,14 +105,12 @@ name: general_info
 
 
 ---
-
-name: Definition
-
+name: def1
 
 # Definition
 
-.pull-left-narrow[.center[
-# 📌]]
+
+.pull-left-narrow[![:scale 120%](images/definition.jpg)]
 
 .pull-right-wide[ 
 **Definition**
@@ -165,8 +122,8 @@ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Da
 
 # Definition
 
-.pull-left-narrow[.center[
-# 📌]]
+
+.pull-left-narrow[![:scale 120%](images/definition.jpg)]
 
 .pull-right-wide[
 
@@ -182,16 +139,13 @@ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Da
 ]
 
 
-
-
-
 ---
 
 # Definition
 
 
-.pull-left-narrow[.center[
-#📍]]
+.pull-left-narrow[![:scale 120%](images/definition.jpg)]
+
 
 
 
@@ -201,8 +155,6 @@ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Da
 - Data is only a partial representation of the truth.
 ]
 
-.pull-left-narrow[.center[
-# 📌]]
 
 .pull-right-wide[
 **Data Collection**
@@ -216,10 +168,11 @@ Statistician  [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) defined *Da
 
 ---
 name: ex1
+background-color: #196F3D96
 
-# Leading Example
+# Practical Example
 
-.pull-left-narrow[.center[`r icon::fa("file-alt", size = 3)`]]
+.pull-left-narrow[![:scale 140%](images/Lead-example.png)]
 
 
 
@@ -232,12 +185,12 @@ A simple question that might be of interest at a strategic level for the univers
 
 
 ---
-class: inverse
+background-color: #94312696
 
 
-# Leading Example
+# Practical Example
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`]]
+.pull-left-narrow[![](images/Voting.png)]
 
 .pull-right-wide[
 **Voting Question 1**
@@ -262,12 +215,11 @@ What proportion are we talking about?
 
 
 ---
-class: inverse
+background-color: #94312696
 
+# Practical Example
 
-# Leading Example
-
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`]]
+.pull-left-narrow[![](images/Voting.png)]
 
 .pull-right-wide[
 **Voting Question 2**
@@ -291,13 +243,9 @@ What proportion would we prefer to inquire about?
 
 
 ---
+background-color: #196F3D96
 
-
-# Leading Example
-
-
-
-.pull-left-narrow[.center[`r icon::fa("file-alt", size = 3)`]]
+# Practical Example
 
 .pull-right-wide[
 
@@ -315,13 +263,13 @@ What proportion would we prefer to inquire about?
 
 
 ---
-class: inverse
+background-color: #94312696
 
 
-# .col-ex[Leading Example]
+# Practical Example
 
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`]]
+.pull-left-narrow[![](images/Voting.png)]
 
 .pull-right-wide[
 **.col-vot[Voting Question 3]**
@@ -341,12 +289,9 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 
 ---
+background-color:  #196F3D96
+# Practical Example
 
-# Leading Example
-
-
-
-.pull-left-narrow[.center[`r icon::fa("file-alt", size = 3)`]]
 
 .pull-right-wide[
 **Example 1 (cont.)**
@@ -365,7 +310,7 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 # Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("image", size = 3)`️]]
+.pull-left-narrow[![](images/illustration.jpg)]
 
 .pull-right-wide[
 **Illustration 1**
@@ -383,18 +328,13 @@ What is the advantage of having a (non exact) universal proportion with respect 
 
 ]
 
-
-
-
 ---
-
-
-class: inverse
-
+background-color: #94312696
 
 #  Simulation Study
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`️]]
+.pull-left-narrow[![](images/Voting.png)]
+
 
 .pull-right-wide[
 **Voting Question 4**
@@ -424,6 +364,7 @@ name: sim1
 
 .pull-right-wide[
 
+**Simulation study 1**
 
 We are able, using a statistical software like `R` ([see the `R` Project for Statistical Computing](https://www.r-project.org/)), to simulate the situation. For that, we need the following ingredients:
   
@@ -449,6 +390,8 @@ We will first suppose that, for the last ingredient, the fact of attending the c
 
 .right-column[
 
+**Simulation study (cont.)**
+
 Say we do the experiment for a number $n=300$ of students attending the class. The simulation study does the following:
 - Put the students (their records) in a random order.
 
@@ -464,12 +407,11 @@ One can also do this simulation study for different values (i.e. many) of the nu
 
 
 ---
-class: inverse
-
+background-color:  #94312696
 # .col-sim[Simulation Study]
 
 
-.pull-left-narrow[.center[`r icon::fa("hand-point-up", size = 3)`️]]
+.pull-left-narrow[![](images/Voting.png)]
 
 .pull-right-wide[
 **Voting Question 5**
@@ -537,11 +479,23 @@ ggplot(dat) +
 ] <!--end of panelset-->
 
 ---
+class: center, middle
+
+## Try it yourself 
+Try to replicate the simulation by varying the `sample_size` and `pop` argument.
+
+
+![:scale 55%](gif_intro_stats/copy_paste_simu1.gif)
+
+
+
+---
+
+
 name: takehome1
 #️ Take home message
 
-.pull-left-narrow[.center[
- #💡]]
+.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
 
 
 
@@ -572,8 +526,8 @@ interest.
 
 #️ Take home message
 
-.pull-left-narrow[.center[
- #💡]]
+.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
+
 
 .pull-right-wide[
 
@@ -596,8 +550,8 @@ interest.
 
 # Take home message
 
-.pull-left-narrow[.center[
- #💡]]
+.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
+
 
 .pull-right-wide[
 ### **Yes we can!**
@@ -618,9 +572,8 @@ For that we will need to learn about:
 
 # Take home message
 
+.pull-left-narrow[.center[![](images/TakeHome.jpg)]]
 
-.pull-left-narrow[.center[
- #💡]]
 
 .pull-right-wide[
 ###**Objectives**
@@ -643,11 +596,14 @@ Today, statistical methods are applied in all fields that involve decision makin
 ]
 
 ---
+background-color: #62656796
 name: hw1
 # Homework
 
-.pull-left-narrow[.center[
- #📝]]
+
+
+.pull-left-narrow[.center[![](images/Homework2.jpg)]]
+
 
 .pull-right-wide[
 
@@ -665,3 +621,24 @@ name: hw1
 
 ]
 
+---
+background-color: #78421296
+# Historical Note
+.pull-left-narrow[.center[![](images/history2.jpg)]]
+
+.pull-right-wide[
+
+
+- John Wilder Tukey was an American mathematician best known for development of the Fast Fourier Transform (FFT) algorithm and box plot
+
+]
+
+---
+background-color: #7D660896
+class: center, middle
+
+
+# Any questions?
+
+
+![:scale 30%](images/Open-Question.jpg)

@@ -28,7 +28,37 @@
 --my-coral:          #903030;
 --my-red:            #600018;
 --my-pink:           #c09090;
+
+
+--col-hist = #784212 ;
+--col-optio = #7d6608 ;
+--col-stand = #154360 ;
+--col-sim = #626567 ;
+--col-vot =  #943126 ;
+--col-ex = #196f3d  ;
+
+
+
 }
+
+
+
+
+
+/* -- define logo position --*/
+.my-logo-right {
+content: "";
+    position: absolute;
+    right:   10px;
+    bottom: 10px;
+    height: 40px;
+    width: 120px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(https://edu.ge.ch/sem/sites/default/files/styles/zoom/public/ressources/image_sansmodif2.jpg?itok=qY2dbVOe)
+}
+
+
 
 /*-- LINKS/ANCHORS --*/
 a {
